@@ -1,8 +1,8 @@
 {
- "version": "0.9.10",
- "build": "2026-11-29 05:59 UTC",
+ "version": "0.9.11",
+ "build": "2026-11-29 07:11 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "c4b4bc712b6fa4229089b3888cd40084485b2f9b308001d815f9e89d1ce1a693",
- "size": 51600834,
- "notes": "Magnum Launcher 모델·모션 추가, 좀비 장비 창 키(기본 N: /변이유전자)"
+ "sha256": "51d5e34e21f81fbbd48a7159ad8403d3fd71cf71b30f84cf2172872cb6b79fba",
+ "size": 51610372,
+ "notes": "M3 BlackDragon 영혼 드래곤 모델"
 }
