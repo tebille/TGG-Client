@@ -1,8 +1,8 @@
 {
- "version": "0.9.8",
- "build": "2026-11-29 03:30 UTC",
+ "version": "0.9.9",
+ "build": "2026-11-29 04:38 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "2454a00f3bd4cf4457751ea9d12fdeac9f5ae28bedbc3c254d12eacee94298de",
- "size": 51178313,
- "notes": "HUD 새 디자인: 모서리를 깎은 어두운 판(아이콘 | 값, 아래 막대)으로 총·체력·방어막 표시, 재장전 중 진행 막대, 근접무기 MELEE 판"
+ "sha256": "c3235a08336a4869157d713834befb1d93d06c1c24735306dfeffb9b5406b974",
+ "size": 51532376,
+ "notes": "HUD 글꼴을 픽셀 글꼴(Galmuri11 Bold)로: 숫자·한글·영어, 라운드 패널을 상태 | 시간 형태로"
 }
