@@ -1,8 +1,8 @@
 {
- "version": "0.9.9",
- "build": "2026-11-29 04:38 UTC",
+ "version": "0.9.10",
+ "build": "2026-11-29 05:59 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "c3235a08336a4869157d713834befb1d93d06c1c24735306dfeffb9b5406b974",
- "size": 51532376,
- "notes": "HUD 글꼴을 픽셀 글꼴(Galmuri11 Bold)로: 숫자·한글·영어, 라운드 패널을 상태 | 시간 형태로"
+ "sha256": "c4b4bc712b6fa4229089b3888cd40084485b2f9b308001d815f9e89d1ce1a693",
+ "size": 51600834,
+ "notes": "Magnum Launcher 모델·모션 추가, 좀비 장비 창 키(기본 N: /변이유전자)"
 }
