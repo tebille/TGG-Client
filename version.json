@@ -1,8 +1,8 @@
 {
- "version": "0.9.7",
- "build": "2026-11-28 06:08 UTC",
+ "version": "0.9.8",
+ "build": "2026-11-29 03:30 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "2335c68da2fdaa9dff6aa1726cefdf3b4e9dc70680b2dc14de2a77520b93062f",
- "size": 51146735,
- "notes": "대공포(Type-96) 탑승 1인칭 조작 화면: 손잡이를 쥔 양손, 조준 링, 쌍열 포신(사격 중 포신 반동)"
+ "sha256": "2454a00f3bd4cf4457751ea9d12fdeac9f5ae28bedbc3c254d12eacee94298de",
+ "size": 51178313,
+ "notes": "HUD 새 디자인: 모서리를 깎은 어두운 판(아이콘 | 값, 아래 막대)으로 총·체력·방어막 표시, 재장전 중 진행 막대, 근접무기 MELEE 판"
 }
