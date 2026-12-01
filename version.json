@@ -1,8 +1,8 @@
 {
- "version": "0.9.11",
- "build": "2026-11-29 07:11 UTC",
+ "version": "0.9.12",
+ "build": "2026-12-01 13:45 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "51d5e34e21f81fbbd48a7159ad8403d3fd71cf71b30f84cf2172872cb6b79fba",
- "size": 51610372,
- "notes": "M3 BlackDragon 영혼 드래곤 모델"
+ "sha256": "117d1ce7b42d31b08c1c1aaf52de5ea41a7efa6a062a9875e29c56acf8408de7",
+ "size": 51759508,
+ "notes": "다크나이트 새 모델, 화룡포 화룡 모델, Magma Launcher 이름"
 }
