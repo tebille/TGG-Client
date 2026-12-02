@@ -1,8 +1,8 @@
 {
- "version": "0.9.12",
- "build": "2026-12-01 13:45 UTC",
+ "version": "0.9.13",
+ "build": "2026-12-02 08:35 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "117d1ce7b42d31b08c1c1aaf52de5ea41a7efa6a062a9875e29c56acf8408de7",
- "size": 51759508,
- "notes": "다크나이트 새 모델, 화룡포 화룡 모델, Magma Launcher 이름"
+ "sha256": "ab14f11e97af8b3b93c8ba1dc8b67314c1531ce84990ba5717e288239da3e74a",
+ "size": 51760233,
+ "notes": "다크나이트 조준 막기, 강화 화면 확률·천장 표시, 화룡 색"
 }
