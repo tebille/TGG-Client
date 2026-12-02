@@ -1,8 +1,8 @@
 {
- "version": "0.9.13",
- "build": "2026-12-02 08:35 UTC",
+ "version": "0.9.14",
+ "build": "2026-12-02 14:10 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "ab14f11e97af8b3b93c8ba1dc8b67314c1531ce84990ba5717e288239da3e74a",
- "size": 51760233,
- "notes": "다크나이트 조준 막기, 강화 화면 확률·천장 표시, 화룡 색"
+ "sha256": "51f128fb05a2909db61b009760a3fc88bff7e43525fba43d068d104561785473",
+ "size": 51835412,
+ "notes": "Magma Launcher 새 모델, Tempest 빙화의 향연(한 자루씩 교대: 불은 왼손·왼쪽 버튼, 얼음은 오른손·오른쪽 버튼, 공이를 치는 손)"
 }
