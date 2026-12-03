@@ -1,8 +1,8 @@
 {
- "version": "0.9.14",
- "build": "2026-12-02 14:10 UTC",
+ "version": "0.9.15",
+ "build": "2026-12-03 11:40 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "51f128fb05a2909db61b009760a3fc88bff7e43525fba43d068d104561785473",
- "size": 51835412,
- "notes": "Magma Launcher 새 모델, Tempest 빙화의 향연(한 자루씩 교대: 불은 왼손·왼쪽 버튼, 얼음은 오른손·오른쪽 버튼, 공이를 치는 손)"
+ "sha256": "3c8e6403dd056073cfbac8f0027a3b017f903e3fb136af258455ef778fb47cc8",
+ "size": 51853273,
+ "notes": "일본도 참격 연출 모델(초승달·먹선·섬광·검기), 썬/문 라이징 데이브레이커 리워크(장전 4초, DAYBREAK 형태 탄창)"
 }
