@@ -1,8 +1,8 @@
 {
- "version": "0.9.15",
- "build": "2026-12-03 11:40 UTC",
+ "version": "0.9.16",
+ "build": "2026-12-04 14:53 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "3c8e6403dd056073cfbac8f0027a3b017f903e3fb136af258455ef778fb47cc8",
- "size": 51853273,
- "notes": "일본도 참격 연출 모델(초승달·먹선·섬광·검기), 썬/문 라이징 데이브레이커 리워크(장전 4초, DAYBREAK 형태 탄창)"
+ "sha256": "2d4f4bf1bcabfaa67bcc19177a40068192bee7a48ae5d35abafb8ff5c1115873",
+ "size": 51945788,
+ "notes": "TaserShield 새 모델(유리 방패), 전기방패 MK-II 전용 모델(예전 TaserShield 모델), 새 근접무기 Helios Rail-Lance"
 }
