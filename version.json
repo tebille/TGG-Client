@@ -1,8 +1,8 @@
 {
- "version": "0.9.16",
- "build": "2026-12-04 14:53 UTC",
+ "version": "0.9.17",
+ "build": "2026-12-04 15:45 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "2d4f4bf1bcabfaa67bcc19177a40068192bee7a48ae5d35abafb8ff5c1115873",
- "size": 51945788,
- "notes": "TaserShield 새 모델(유리 방패), 전기방패 MK-II 전용 모델(예전 TaserShield 모델), 새 근접무기 Helios Rail-Lance"
+ "sha256": "56f1174053eb5698813e35033d02760e128e42abce5bfabbbf794cefae101336",
+ "size": 51946106,
+ "notes": "TaserShield 유리 부분이 투명하게 보이도록 수정(앞이 보임)"
 }
