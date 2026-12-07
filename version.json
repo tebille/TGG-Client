@@ -1,8 +1,8 @@
 {
- "version": "0.9.18",
- "build": "2026-12-05 16:24 UTC",
+ "version": "0.9.19",
+ "build": "2026-12-07 06:05 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "30210ff1e9190fb28dae3981c6625ea400d1fefc443512f9348d100eff3c847d",
- "size": 51962248,
- "notes": "좀비 장비 화면 패시브 2칸, 녹슨 권총(좀비 전용) 모델"
+ "sha256": "655edf962139aea6993123f607ad5694d0c4963efd19a3cf74e333cc6201cb44",
+ "size": 51964313,
+ "notes": "Gravity Luna(커스텀 특수무기) 모델"
 }
