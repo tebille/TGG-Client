@@ -1,8 +1,8 @@
 {
- "version": "0.9.19",
- "build": "2026-12-07 06:05 UTC",
+ "version": "0.9.20",
+ "build": "2026-12-07 16:04 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "655edf962139aea6993123f607ad5694d0c4963efd19a3cf74e333cc6201cb44",
- "size": 51964313,
- "notes": "Gravity Luna(커스텀 특수무기) 모델"
+ "sha256": "a98524f3af19d777efc0e9682c63a063c35c014752aff4f6ae8fd67d34f29529",
+ "size": 52024685,
+ "notes": "신규 무기 Winchester M1887 모델"
 }
