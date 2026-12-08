@@ -1,8 +1,8 @@
 {
- "version": "0.9.20",
- "build": "2026-12-07 16:04 UTC",
+ "version": "0.9.21",
+ "build": "2026-12-08 04:19 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "a98524f3af19d777efc0e9682c63a063c35c014752aff4f6ae8fd67d34f29529",
- "size": 52024685,
- "notes": "신규 무기 Winchester M1887 모델"
+ "sha256": "7ecc3250035678c6b867c9b5728d52d1690590f1b1eaff7e4a2499319662e4ac",
+ "size": 52024751,
+ "notes": "Winchester M1887: 총 목록·효과음 보완"
 }
