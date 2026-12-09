@@ -1,8 +1,8 @@
 {
- "version": "0.9.22",
- "build": "2026-12-08 15:08 UTC",
+ "version": "0.9.23",
+ "build": "2026-12-09 11:03 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "81d45d9f129d42156713f94e11a3f6929ee98b0a0ff8cbf66018538bac5a5eb2",
- "size": 52119044,
- "notes": "Astra Max: 총·항체 백신 모델 추가, Gravity Luna 삭제"
+ "sha256": "69f64a3e91201ee3605a3ea878b15df23465d54e523d93599ed92c276a83205d",
+ "size": 52143256,
+ "notes": "0.9.23: 신무기 NightRunner(커스텀 보조무기·기동장비) 모델 추가"
 }
