@@ -1,8 +1,8 @@
 {
- "version": "0.9.23",
- "build": "2026-12-09 11:03 UTC",
+ "version": "0.9.24",
+ "build": "2026-12-10 13:54 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "69f64a3e91201ee3605a3ea878b15df23465d54e523d93599ed92c276a83205d",
- "size": 52143256,
- "notes": "0.9.23: 신무기 NightRunner(커스텀 보조무기·기동장비) 모델 추가"
+ "sha256": "96f2b53d6e7eb7df44893f3137d497b336540dff49f26cf3a3d9e8c22b2f43d1",
+ "size": 52181885,
+ "notes": "Black Void Chain(마왕 사슬검 리메이크): 궁극기 장면 카메라(tgg:camera, 기울기·시야각, 0.2초 복귀), 새 1인칭 모델·모션, 공허색 참격"
 }
