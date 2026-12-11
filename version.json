@@ -1,8 +1,8 @@
 {
- "version": "0.9.27",
- "build": "2026-12-11 09:03 UTC",
+ "version": "0.9.28",
+ "build": "2026-12-11 09:21 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "3104b40f1bfcaeebe96db6a6b0e744ab0a3d27a825ce8948fb0da8ee6a48467b",
- "size": 52785627,
- "notes": "Revenant·Astra Max·NightRunner 아이템 모델이 1.21.1에서 깨지던 문제 수정(각도)"
+ "sha256": "cdcdf4fd11c6baa82fe338f8b4a1105cf79a7be26f3cef0b26aa5147a23c59d4",
+ "size": 52785738,
+ "notes": "NightRunner·Revenant·Astra Max·Winchester 3인칭 들고 있는 자세 수정"
 }
