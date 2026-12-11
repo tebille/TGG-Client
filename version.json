@@ -1,8 +1,8 @@
 {
- "version": "0.9.30",
- "build": "2026-12-11 13:46 UTC",
+ "version": "0.9.31",
+ "build": "2026-12-11 15:39 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "5048deaef8f90321ad59d0de5a68ef1d56e64c1f0be6fda345f2791d033fa33d",
- "size": 52786699,
- "notes": "Tab 플레이어 목록이 TGG HUD(라운드 패널)에 가려지지 않게: 목록을 HUD 위에 그립니다."
+ "sha256": "8ec6c76221742ff3bbac0aeed7a83efc04f6ccbf14f231717d7f0ae40360e64a",
+ "size": 52479199,
+ "notes": "새 HUD 디자인(이름판·HP·행동 패널·매치 바·퀘스트), NightDrafter 잔상(미드나잇 블루)"
 }
