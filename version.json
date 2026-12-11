@@ -1,8 +1,8 @@
 {
- "version": "0.9.28",
- "build": "2026-12-11 09:21 UTC",
+ "version": "0.9.29",
+ "build": "2026-12-11 10:54 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "cdcdf4fd11c6baa82fe338f8b4a1105cf79a7be26f3cef0b26aa5147a23c59d4",
- "size": 52785738,
- "notes": "NightRunner·Revenant·Astra Max·Winchester 3인칭 들고 있는 자세 수정"
+ "sha256": "48984452ef03ee194ae6798e79c43e3faf5471b2ba63d02048345af8c3a3cf4d",
+ "size": 52785828,
+ "notes": "NightDrafter 3인칭: 기가 피스트처럼 팔에 끼워 보이게 변경"
 }
