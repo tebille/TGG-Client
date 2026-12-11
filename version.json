@@ -1,8 +1,8 @@
 {
- "version": "0.9.25",
- "build": "2026-12-10 14:28 UTC",
+ "version": "0.9.26",
+ "build": "2026-12-11 08:50 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "490d15d86256ce64415c35a47248279116fa79429a0376d2ee204ed6b5accc55",
- "size": 52182230,
- "notes": "궁극기 장면에서 카메라가 가까이 가면 시전자가 사라지던 문제 수정"
+ "sha256": "1c7f33821f9f9e7430a5ffeb15dae6152304b17ed38848d57789b2fdef4f29d1",
+ "size": 52773795,
+ "notes": "Revenant 총 추가, Astra Max·NightRunner 모델 교체"
 }
