@@ -1,8 +1,8 @@
 {
- "version": "0.9.29",
- "build": "2026-12-11 10:54 UTC",
+ "version": "0.9.30",
+ "build": "2026-12-11 13:46 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "48984452ef03ee194ae6798e79c43e3faf5471b2ba63d02048345af8c3a3cf4d",
- "size": 52785828,
- "notes": "NightDrafter 3인칭: 기가 피스트처럼 팔에 끼워 보이게 변경"
+ "sha256": "5048deaef8f90321ad59d0de5a68ef1d56e64c1f0be6fda345f2791d033fa33d",
+ "size": 52786699,
+ "notes": "Tab 플레이어 목록이 TGG HUD(라운드 패널)에 가려지지 않게: 목록을 HUD 위에 그립니다."
 }
