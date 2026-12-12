@@ -1,8 +1,8 @@
 {
- "version": "0.9.32",
- "build": "2026-12-11 16:11 UTC",
+ "version": "0.9.33",
+ "build": "2026-12-12 06:04 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "6f7ba190c27ebe8a83210826204cc1d0045abbe676f575ebccec0cf37e25da0a",
- "size": 52479726,
- "notes": "HUD가 ImmediatelyFast와 함께 어둡게 그려지던 문제 수정, 긴 사이드바 아래로 킬피드 이동"
+ "sha256": "1a5dad543473e12ba6311bd85c37064e355d72f7077f4767d641c4cf4d5b4813",
+ "size": 52486966,
+ "notes": "HUD: 핫바 위 무기 쿨타임 칩, 픽셀 방어도 패널, 게임이 끝나면 아래 HUD·좀비 붉은 효과 초기화"
 }
