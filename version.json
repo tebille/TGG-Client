@@ -1,8 +1,8 @@
 {
- "version": "0.9.34",
- "build": "2026-12-12 13:07 UTC",
+ "version": "0.9.35",
+ "build": "2026-12-12 13:24 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "02826e8fb3d47e512fef52a7d5b7daa937f2d19ec11b40d8d2de40dfa7d22866",
- "size": 52631875,
- "notes": "신규 보조무기 Vector 4: 총 모델·1인칭 장전 모션·3인칭 파지, F 특수 상대성 이론 홀로그램"
+ "sha256": "156170e0a617fc99df73c7c2863dacb85f90b8a92a9b5ddc281fbb9ef9126ea5",
+ "size": 52632006,
+ "notes": "총 장전 손잡이가 플레이어 스킨으로 보이던 문제 수정, 3인칭 장전 손잡이 표시, Vector 4 빈 탄창 소리"
 }
