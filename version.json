@@ -1,8 +1,8 @@
 {
- "version": "0.9.33",
- "build": "2026-12-12 06:04 UTC",
+ "version": "0.9.34",
+ "build": "2026-12-12 13:07 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "1a5dad543473e12ba6311bd85c37064e355d72f7077f4767d641c4cf4d5b4813",
- "size": 52486966,
- "notes": "HUD: 핫바 위 무기 쿨타임 칩, 픽셀 방어도 패널, 게임이 끝나면 아래 HUD·좀비 붉은 효과 초기화"
+ "sha256": "02826e8fb3d47e512fef52a7d5b7daa937f2d19ec11b40d8d2de40dfa7d22866",
+ "size": 52631875,
+ "notes": "신규 보조무기 Vector 4: 총 모델·1인칭 장전 모션·3인칭 파지, F 특수 상대성 이론 홀로그램"
 }
