@@ -1,8 +1,8 @@
 {
- "version": "0.9.39",
- "build": "2026-12-13 15:38 UTC",
+ "version": "0.9.40",
+ "build": "2026-12-13 17:48 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "50a9d5b9b067bdde478d10fc2308c104fd0aa313703bf796322d4676e4af4b7d",
- "size": 52956264,
- "notes": "Rocket FireStormer 3인칭 모델을 손잡이 축으로 180도 돌림(톱날 면이 앞, 화염이 뒤)"
+ "sha256": "24f1d5db1ba15c646089e252d9827e9bee7a28d722d8c2caab3cccd9843b9368",
+ "size": 53041212,
+ "notes": "일본도 F 패링에 쇳소리와 바람 소리를 추가했습니다. 새 패링 모션과 AVGN Dance는 서버 업데이트 후 적용됩니다."
 }
