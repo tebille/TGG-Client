@@ -1,8 +1,8 @@
 {
- "version": "0.9.35",
- "build": "2026-12-12 13:24 UTC",
+ "version": "0.9.36",
+ "build": "2026-12-13 11:51 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "156170e0a617fc99df73c7c2863dacb85f90b8a92a9b5ddc281fbb9ef9126ea5",
- "size": 52632006,
- "notes": "총 장전 손잡이가 플레이어 스킨으로 보이던 문제 수정, 3인칭 장전 손잡이 표시, Vector 4 빈 탄창 소리"
+ "sha256": "c14cd50c1f853bb0edf91876950e61d0083f1f3ccd828c3899ca6e0482a3ef93",
+ "size": 52778264,
+ "notes": "화면 암전 연출 추가(Rocket FireStormer 처형 장면), Rocket FireStormer·Eltina 무기 모델 추가"
 }
