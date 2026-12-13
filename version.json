@@ -1,8 +1,8 @@
 {
- "version": "0.9.38",
- "build": "2026-12-13 13:17 UTC",
+ "version": "0.9.39",
+ "build": "2026-12-13 15:38 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "4d43a94897c354e56ea9c3774c42343ca5aeef5862d30bd296aab050c77c858f",
- "size": 52956265,
- "notes": "Rocket FireStormer 3인칭 파지(분사구가 앞을 향하고 손잡이를 쥠), Eltina 빈 탄창 소리"
+ "sha256": "50a9d5b9b067bdde478d10fc2308c104fd0aa313703bf796322d4676e4af4b7d",
+ "size": 52956264,
+ "notes": "Rocket FireStormer 3인칭 모델을 손잡이 축으로 180도 돌림(톱날 면이 앞, 화염이 뒤)"
 }
