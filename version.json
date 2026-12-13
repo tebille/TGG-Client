@@ -1,8 +1,8 @@
 {
- "version": "0.9.36",
- "build": "2026-12-13 11:51 UTC",
+ "version": "0.9.37",
+ "build": "2026-12-13 12:39 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "c14cd50c1f853bb0edf91876950e61d0083f1f3ccd828c3899ca6e0482a3ef93",
- "size": 52778264,
- "notes": "화면 암전 연출 추가(Rocket FireStormer 처형 장면), Rocket FireStormer·Eltina 무기 모델 추가"
+ "sha256": "39fd093d86e5fadcf84acda5dc3f8b79f74900ef24d593c565e512710bf9a68c",
+ "size": 52956240,
+ "notes": "Rocket FireStormer 1인칭 애니메이션·3인칭 파지 수정, Eltina 총 리그 추가(견착 자세), 컷신 중 반투명 처리 없앰"
 }
