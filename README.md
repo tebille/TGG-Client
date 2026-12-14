@@ -5,6 +5,6 @@
 직접 설치하려면 [tgg-client.jar](https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar) 를 받아 `.minecraft/mods` 에 넣으세요 (Fabric API 필요).
 한 번 설치하면 게임을 켤 때마다 이 저장소에서 새 버전을 확인해 자동으로 업데이트합니다.
 
-현재 버전은 0.9.49입니다. (빌드 2026-12-14 08:27 UTC)
+현재 버전은 0.9.50입니다. (빌드 2026-12-14 14:16 UTC)
 
-Rocket FireStormer 동작에서 팔이 화면을 덮는 문제를 수정하고 일반 AK-47의 시점과 연속 동작을 부드럽게 조정했습니다.
+화면 크기와 GUI 배율에 따라 킬로그가 화면 밖으로 밀리던 문제를 고쳤습니다. 처치·감염 기록이 채팅에만 도착해도 HUD에 표시되며, 같은 기록은 한 번만 뜹니다. 메뉴의 좀비 DNA 명칭도 통일했습니다.
