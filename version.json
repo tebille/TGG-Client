@@ -1,8 +1,8 @@
 {
- "version": "0.9.46",
- "build": "2026-12-14 06:06 UTC",
+ "version": "0.9.48",
+ "build": "2026-12-14 07:30 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "06bf57a7710e059ecb7255b2d53f8cbb81a1c54275832162bb2ee813c737f834",
- "size": 49575111,
- "notes": "장전 중 화면 중앙을 덜 가리도록 손과 장비의 위치를 조정했습니다. 너클을 주먹에 맞추고 망치의 연속 동작을 수직 내려찍기로 바꿨습니다. 로켓대검의 불꽃 방향과 택티컬보우의 탄약 표시를 수정하고 메인 메뉴 하단 버튼의 글자를 더 선명하게 표시합니다."
+ "sha256": "cfcfaffccff9051e949e9346f388fe0edcc272f2c69445c9c61b1be2dead1924",
+ "size": 49726012,
+ "notes": "망치의 내려찍는 동작을 개선했습니다. 서버 리소스팩을 받지 않는 모드 사용자도 Stock Dance 음악을 들을 수 있습니다."
 }
