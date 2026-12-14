@@ -1,8 +1,8 @@
 {
- "version": "0.9.44",
- "build": "2026-12-14 03:31 UTC",
+ "version": "0.9.45",
+ "build": "2026-12-14 05:05 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "4d5ee2ed7262e8a77b644d8bad3001b2165a32c967d61e9c99a5b605cb0fe155",
- "size": 49511938,
- "notes": "메뉴와 아이콘을 개선하고 무기별 모션과 3인칭 손 위치를 조정했습니다. 모드 내장 그래픽을 사용할 때 SmellResourcePack의 중복 다운로드를 차단합니다."
+ "sha256": "3741b776b15afe4218d4437681a5e61b1f5c9c92ce3ca6fad589238dbdeb207a",
+ "size": 49559335,
+ "notes": "무기별 1인칭 모션과 3인칭 팔 동작을 개선했습니다. 일반 AK-47과 아포칼립스 버전의 동작을 분리하고, 근접 무기의 한손·양손·쌍수 동작을 구분했습니다. 스팅어 IV의 팔 중복 표시를 수정하고 무기 설명의 특수문자를 복원했습니다."
 }
