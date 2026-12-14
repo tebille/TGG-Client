@@ -1,8 +1,8 @@
 {
- "version": "0.9.40",
- "build": "2026-12-13 17:48 UTC",
+ "version": "0.9.44",
+ "build": "2026-12-14 03:31 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "24f1d5db1ba15c646089e252d9827e9bee7a28d722d8c2caab3cccd9843b9368",
- "size": 53041212,
- "notes": "일본도 F 패링에 쇳소리와 바람 소리를 추가했습니다. 새 패링 모션과 AVGN Dance는 서버 업데이트 후 적용됩니다."
+ "sha256": "4d5ee2ed7262e8a77b644d8bad3001b2165a32c967d61e9c99a5b605cb0fe155",
+ "size": 49511938,
+ "notes": "메뉴와 아이콘을 개선하고 무기별 모션과 3인칭 손 위치를 조정했습니다. 모드 내장 그래픽을 사용할 때 SmellResourcePack의 중복 다운로드를 차단합니다."
 }
