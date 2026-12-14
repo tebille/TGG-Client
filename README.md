@@ -5,6 +5,6 @@
 직접 설치하려면 [tgg-client.jar](https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar) 를 받아 `.minecraft/mods` 에 넣으세요 (Fabric API 필요).
 한 번 설치하면 게임을 켤 때마다 이 저장소에서 새 버전을 확인해 자동으로 업데이트합니다.
 
-현재 버전은 0.9.48입니다. (빌드 2026-12-14 07:30 UTC)
+현재 버전은 0.9.49입니다. (빌드 2026-12-14 08:27 UTC)
 
-망치의 내려찍는 동작을 개선했습니다. 서버 리소스팩을 받지 않는 모드 사용자도 Stock Dance 음악을 들을 수 있습니다.
+Rocket FireStormer 동작에서 팔이 화면을 덮는 문제를 수정하고 일반 AK-47의 시점과 연속 동작을 부드럽게 조정했습니다.

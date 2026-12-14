@@ -1,8 +1,8 @@
 {
- "version": "0.9.48",
- "build": "2026-12-14 07:30 UTC",
+ "version": "0.9.49",
+ "build": "2026-12-14 08:27 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "cfcfaffccff9051e949e9346f388fe0edcc272f2c69445c9c61b1be2dead1924",
- "size": 49726012,
- "notes": "망치의 내려찍는 동작을 개선했습니다. 서버 리소스팩을 받지 않는 모드 사용자도 Stock Dance 음악을 들을 수 있습니다."
+ "sha256": "711bf6c493a30392e89cf02cf42907bacbe38d2d65649fc1b0190db4091ebf40",
+ "size": 46926953,
+ "notes": "Rocket FireStormer 동작에서 팔이 화면을 덮는 문제를 수정하고 일반 AK-47의 시점과 연속 동작을 부드럽게 조정했습니다."
 }
