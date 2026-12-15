@@ -1,8 +1,8 @@
 {
- "version": "0.9.50",
- "build": "2026-12-14 14:16 UTC",
+ "version": "0.9.51",
+ "build": "2026-12-15 07:53 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "519e1802cd71ca85d214836f59363d1857a60712aa92d60b3f12e078cfd99c3d",
- "size": 46779403,
- "notes": "화면 크기와 GUI 배율에 따라 킬로그가 화면 밖으로 밀리던 문제를 고쳤습니다. 처치·감염 기록이 채팅에만 도착해도 HUD에 표시되며, 같은 기록은 한 번만 뜹니다. 메뉴의 좀비 DNA 명칭도 통일했습니다."
+ "sha256": "6add00a15f08f78d4d7ec35fce23258e3564f6821b91dc0f9e6f30b0947ba7f2",
+ "size": 46420673,
+ "notes": "채팅이 체력바와 핫바 등 HUD에 가려지던 문제를 고쳤습니다. 기본 H키로 HUD 편집 화면을 열고 스코어보드를 드래그해 위치를 바꾸거나 휠로 크기를 조절하세요. 편집 화면을 닫으면 설정이 저장됩니다."
 }
