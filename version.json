@@ -1,8 +1,8 @@
 {
- "version": "0.9.55",
- "build": "2026-12-15 13:01 UTC",
+ "version": "0.9.64",
+ "build": "2026-12-16 08:44 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "0dcaaecc23b03f062d80d1c2eb6fa1f618a84cbf98c8a5bf3b208b69cc15136e",
- "size": 46834418,
- "notes": "듀얼 파이널 팬텀은 한 손으로 세 발을 쏘는 동안 반대쪽 총구를 약 85도로 들어 올립니다. 총검술의 세 가지 타격 동작과 잔상을 다듬고 좀비 DNA에 패시브 페이지를 추가했습니다. 새 점사 간격과 총검술 45발은 서버 패치 적용 후 반영됩니다."
+ "sha256": "ceba35e20f37ac9aaa5eb3dfd7ed3d85e9ec43ad0aabae2bfd238c2918d4a11a",
+ "size": 51773961,
+ "notes": "좀비 손과 메뉴 아이콘, 탱크·생체통로, 누락된 효과 및 글꼴을 복구했습니다. 아포칼립스 9종은 대응하는 FPS 모델을 공유합니다. 탄창 분리음의 피치를 기존의 80%로 조정했습니다. 이전 공개 버전 이후 완성한 FPS 장전 모션과 효과음도 포함합니다."
 }
