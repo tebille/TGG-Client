@@ -1,8 +1,8 @@
 {
- "version": "0.9.64",
- "build": "2026-12-16 08:44 UTC",
+ "version": "0.9.65",
+ "build": "2026-12-16 09:10 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "ceba35e20f37ac9aaa5eb3dfd7ed3d85e9ec43ad0aabae2bfd238c2918d4a11a",
- "size": 51773961,
- "notes": "좀비 손과 메뉴 아이콘, 탱크·생체통로, 누락된 효과 및 글꼴을 복구했습니다. 아포칼립스 9종은 대응하는 FPS 모델을 공유합니다. 탄창 분리음의 피치를 기존의 80%로 조정했습니다. 이전 공개 버전 이후 완성한 FPS 장전 모션과 효과음도 포함합니다."
+ "sha256": "43eb0d51bbd04b7e549ccdd69f6bb9dc752cfc2dc487b85a20a7660b0511d645",
+ "size": 51727272,
+ "notes": "FPS 무기의 1인칭 시각 반동을 강화하고 누락된 모델을 복구했습니다. X-95와 CZ-806의 홀로사이트 중앙 정렬, 저격총의 조준경 확대, M200과 AWP의 손동작과 애니메이션 연결을 수정했습니다. 화면 반동과 게임 성능 수치는 유지됩니다."
 }
