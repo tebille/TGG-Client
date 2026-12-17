@@ -1,8 +1,8 @@
 {
- "version": "0.9.68",
- "build": "2026-12-16 11:58 UTC",
+ "version": "0.9.69",
+ "build": "2026-12-17 06:38 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "99b039a8e71b685ae9b84d9d40c909a680ec29d88cce2fac4ffb8dcbf229a852",
- "size": 52062851,
- "notes": "FPS 총기의 조준 자세와 장전 연결 동작을 다듬었습니다. M249의 1인칭 크기를 키웠고 AWP 탄창 잔상을 수정했습니다. G36C와 AWP, 올림피아는 기존 아포칼립스 장전 동작을 반영했습니다. 핸드가드 자세는 기본 지속시간인 8초에 맞췄습니다."
+ "sha256": "1b6e295ae05195710cef0dcc8463c50baeef0de8b1141ac0eac8bd70568f48e6",
+ "size": 52061788,
+ "notes": "동일한 업데이트로 게임이 반복 재시작되는 문제를 수정했습니다. 조준 사격 시 조준경이 잠깐 확대됐다가 복귀합니다. FPS 권총은 장전음을 가볍게, 소총은 낮고 또렷하게 조정했습니다."
 }
