@@ -1,8 +1,8 @@
 {
- "version": "0.9.69",
- "build": "2026-12-17 06:38 UTC",
+ "version": "0.9.71",
+ "build": "2026-12-18 10:32 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "1b6e295ae05195710cef0dcc8463c50baeef0de8b1141ac0eac8bd70568f48e6",
- "size": 52061788,
- "notes": "동일한 업데이트로 게임이 반복 재시작되는 문제를 수정했습니다. 조준 사격 시 조준경이 잠깐 확대됐다가 복귀합니다. FPS 권총은 장전음을 가볍게, 소총은 낮고 또렷하게 조정했습니다."
+ "sha256": "22a5b32aef3c6dd9ec1545a168d7aa898d19cae52277174d9587f82fa92263c6",
+ "size": 52424768,
+ "notes": "FPS 총기의 탄피 배출 위치와 3인칭 총기 중복 표시를 수정했습니다. 이벤트 전용 화면은 서버에서 해당 메뉴를 열었을 때만 표시됩니다."
 }
