@@ -1,8 +1,8 @@
 {
- "version": "0.9.82",
- "build": "2026-12-21 09:59 UTC",
+ "version": "0.9.83",
+ "build": "2026-12-21 12:52 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "6958b3760a8146f90b8d6dbc24d602ee75d8b9f29d7f0d4b02edf3cf9aa98475",
- "size": 52549175,
- "notes": "새 뉴비 무기 M4A1 : PATHFINDER가 전용 모델(택티컬 준미래형)과 1인칭 모션으로 보입니다. 무기고에서 하사 이하 플레이어에게 뉴비 무기를 맨 앞에 두고 '뉴비' 표시로 강조합니다."
+ "sha256": "de9e4e5530767fefff348af4e8033e53d8c16751d1b09f857b31abe20695b40e",
+ "size": 52663207,
+ "notes": "뉴비 무기 P226 : PATHFINDER, Tactical Dagger : PATHFINDER, F1 Grenade : PATHFINDER가 전용 모델(택티컬 준미래형)로 보입니다. P226은 1인칭 총 돌리기 모션도 함께 나옵니다."
 }
