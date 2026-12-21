@@ -5,6 +5,6 @@
 직접 설치하려면 [tgg-client.jar](https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar) 를 받아 `.minecraft/mods` 에 넣으세요 (Fabric API 필요).
 한 번 설치하면 게임을 켤 때마다 이 저장소에서 새 버전을 확인해 자동으로 업데이트합니다.
 
-현재 버전은 0.9.80입니다. (빌드 2026-12-20 13:24 UTC)
+현재 버전은 0.9.81입니다. (빌드 2026-12-21 07:59 UTC)
 
-겨울 이벤트 눈송이 상점에서 보급품(룰렛 쿠폰, 암호해독기, 엘리트 박스)과 겨울 무기를 두 구역으로 나눠 보여 줍니다. 구매할 수 없는 상품은 재고 대신 이유를 표시합니다.
+강화 무기(Hydro Mortis Abyss, 아쿠아 라이징 데이브레이커, Drill Destroyer, Dagger of DarkShadow)를 들었을 때 원래 무기의 1인칭 모델과 모션으로 보입니다. 다른 플레이어가 이 무기를 쏘거나 휘두를 때도 3인칭 모델이 사라지지 않습니다.
