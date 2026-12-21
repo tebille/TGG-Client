@@ -1,8 +1,8 @@
 {
- "version": "0.9.83",
- "build": "2026-12-21 12:52 UTC",
+ "version": "0.9.84",
+ "build": "2026-12-21 13:37 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "de9e4e5530767fefff348af4e8033e53d8c16751d1b09f857b31abe20695b40e",
- "size": 52663207,
- "notes": "뉴비 무기 P226 : PATHFINDER, Tactical Dagger : PATHFINDER, F1 Grenade : PATHFINDER가 전용 모델(택티컬 준미래형)로 보입니다. P226은 1인칭 총 돌리기 모션도 함께 나옵니다."
+ "sha256": "f108473513193ac4205d714506c853ccae65cf4e769a49fae0acacc7a8bea3a2",
+ "size": 52676070,
+ "notes": "F1 Grenade : PATHFINDER의 2차 Support 모드(F키)도 F1 모델로 보이고, Support 수류탄이 떨어뜨리는 주사기가 새 전용 모델(택티컬 준미래형 의료 주사기)로 보입니다."
 }
