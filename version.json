@@ -1,8 +1,8 @@
 {
- "version": "0.9.84",
- "build": "2026-12-21 13:37 UTC",
+ "version": "0.9.85",
+ "build": "2026-12-25 02:16 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "f108473513193ac4205d714506c853ccae65cf4e769a49fae0acacc7a8bea3a2",
- "size": 52676070,
- "notes": "F1 Grenade : PATHFINDER의 2차 Support 모드(F키)도 F1 모델로 보이고, Support 수류탄이 떨어뜨리는 주사기가 새 전용 모델(택티컬 준미래형 의료 주사기)로 보입니다."
+ "sha256": "a691c09122e716e8676a287e5b3bb7b93622d96fdc434b64e95454ac58ed6156",
+ "size": 52686112,
+ "notes": "카타스트로피의 왼손 빨간 검이 3인칭에서 철 조각으로 보이던 문제를 고쳤습니다. 적월 오리진이 1인칭에서 전용 모델로 보이고, 다른 사람의 인페르노·크라켄·블리자드·페어리패스터 장전 동작이 서버의 새 장전 시간에 맞습니다."
 }
