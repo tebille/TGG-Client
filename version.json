@@ -1,8 +1,8 @@
 {
- "version": "0.9.88",
- "build": "2026-12-30 13:39 UTC",
+ "version": "0.9.89",
+ "build": "2026-12-30 14:53 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "6171cc3a3817939b65f9b34e7a9cca34bca54723830dd68554ebe1a8df511a5d",
+ "sha256": "aa52f5b6de0b30445b44b802dd3be12ee2257898fc68de01886a0c1f9442924d",
  "size": 53144215,
- "notes": "새 무기 鏡編劍 : クサナギ 의 칼 모델과 휘두르는 동작, 참격 이펙트, F 컷신의 빛나는 잔영과 참격을 추가했습니다."
+ "notes": "鏡編劍 : クサナギ 를 3인칭에서 손에 제대로 쥐도록 칼 위치를 고쳤습니다."
 }
