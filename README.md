@@ -5,6 +5,6 @@
 직접 설치하려면 [tgg-client.jar](https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar) 를 받아 `.minecraft/mods` 에 넣으세요 (Fabric API 필요).
 한 번 설치하면 게임을 켤 때마다 이 저장소에서 새 버전을 확인해 자동으로 업데이트합니다.
 
-현재 버전은 0.9.87입니다. (빌드 2026-12-25 06:01 UTC)
+현재 버전은 0.9.88입니다. (빌드 2026-12-30 13:39 UTC)
 
-Original Aqua Scythe Q에 모드 전용 3D 토네이도 이펙트를 추가했습니다. NovaSpear 연사 속도와 Graviton Laser 장전 시간을 새 수치에 맞췄습니다.
+새 무기 鏡編劍 : クサナギ 의 칼 모델과 휘두르는 동작, 참격 이펙트, F 컷신의 빛나는 잔영과 참격을 추가했습니다.
