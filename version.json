@@ -1,8 +1,8 @@
 {
- "version": "0.9.90",
- "build": "2026-12-31 11:21 UTC",
+ "version": "0.9.91",
+ "build": "2026-12-31 13:23 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "6e2b40210226c99aa4f201161f00bbeaf2a25452668142b16bba69bd84a17d41",
- "size": 53145126,
- "notes": "鏡編劍 : クサナギ 의 F(난섬참무)를 쓰는 동안 잔상이 지나온 자리에 남아 있다가 버프가 끝나면 한꺼번에 사라집니다."
+ "sha256": "271c73c3fb39ac07f150861c04d85fe5e542adb5094d756c5b2b5aab19b3495b",
+ "size": 53382594,
+ "notes": "새 커스텀 무기 IRON ENFORCER: 자기 손으로 곤봉과 방패를 들고, 연속 진압(좌클릭)과 방벽 전개(F)의 모션과 이펙트가 보입니다."
 }

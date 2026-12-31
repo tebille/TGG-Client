@@ -5,6 +5,6 @@
 직접 설치하려면 [tgg-client.jar](https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar) 를 받아 `.minecraft/mods` 에 넣으세요 (Fabric API 필요).
 한 번 설치하면 게임을 켤 때마다 이 저장소에서 새 버전을 확인해 자동으로 업데이트합니다.
 
-현재 버전은 0.9.90입니다. (빌드 2026-12-31 11:21 UTC)
+현재 버전은 0.9.91입니다. (빌드 2026-12-31 13:23 UTC)
 
-鏡編劍 : クサナギ 의 F(난섬참무)를 쓰는 동안 잔상이 지나온 자리에 남아 있다가 버프가 끝나면 한꺼번에 사라집니다.
+새 커스텀 무기 IRON ENFORCER: 자기 손으로 곤봉과 방패를 들고, 연속 진압(좌클릭)과 방벽 전개(F)의 모션과 이펙트가 보입니다.
