@@ -1,8 +1,8 @@
 {
- "version": "0.9.93",
- "build": "2027-01-01 12:27 UTC",
+ "version": "0.9.94",
+ "build": "2027-01-01 15:37 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "dced451af6278273f54cd6307306b0b9f72330907be32f618609cb8196038b5a",
- "size": 53399095,
- "notes": "킬로그에 무기 이름이 실제 색과 굵기로 나옵니다(채팅·HUD). 가까이서 같은 이모트를 쓰면 춤이 같은 부분으로 맞춰집니다. 서버에서 바뀐 무기 장전 시간과 Asimov M249 연사 속도를 맞췄습니다."
+ "sha256": "eceb49d34bd22a9545b8b02e76ea190b493d7f78eac2631b7f52c95f86d08b39",
+ "size": 53619054,
+ "notes": "새 근접무기 Pure Aether를 추가했습니다. 1·3인칭 칼 모델과 휘두르는 동작, 검기와 무아지경 오라, 무아지경 F 컷신이 나옵니다."
 }
