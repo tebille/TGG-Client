@@ -5,6 +5,6 @@
 직접 설치하려면 [tgg-client.jar](https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar) 를 받아 `.minecraft/mods` 에 넣으세요 (Fabric API 필요).
 한 번 설치하면 게임을 켤 때마다 이 저장소에서 새 버전을 확인해 자동으로 업데이트합니다.
 
-현재 버전은 0.9.91입니다. (빌드 2026-12-31 13:23 UTC)
+현재 버전은 0.9.92입니다. (빌드 2027-01-01 10:10 UTC)
 
-새 커스텀 무기 IRON ENFORCER: 자기 손으로 곤봉과 방패를 들고, 연속 진압(좌클릭)과 방벽 전개(F)의 모션과 이펙트가 보입니다.
+한글 입력 추가: 한/영 키로 한글·영어를 바꾸고, 한글 상태에서도 게임 키가 그대로 됩니다. TGG 설정에서 끌 수 있고, Korean Chat Patch가 깔려 있으면 자동으로 꺼집니다.
