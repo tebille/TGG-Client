@@ -1,8 +1,8 @@
 {
- "version": "0.9.92",
- "build": "2027-01-01 10:10 UTC",
+ "version": "0.9.93",
+ "build": "2027-01-01 12:27 UTC",
  "url": "https://raw.githubusercontent.com/tebille/TGG-Client/main/tgg-client.jar",
- "sha256": "b8017b6a15a81741b40d3d4ec435cd0c4192b110894b328bebe99f2e749ad40c",
- "size": 53396465,
- "notes": "한글 입력 추가: 한/영 키로 한글·영어를 바꾸고, 한글 상태에서도 게임 키가 그대로 됩니다. TGG 설정에서 끌 수 있고, Korean Chat Patch가 깔려 있으면 자동으로 꺼집니다."
+ "sha256": "dced451af6278273f54cd6307306b0b9f72330907be32f618609cb8196038b5a",
+ "size": 53399095,
+ "notes": "킬로그에 무기 이름이 실제 색과 굵기로 나옵니다(채팅·HUD). 가까이서 같은 이모트를 쓰면 춤이 같은 부분으로 맞춰집니다. 서버에서 바뀐 무기 장전 시간과 Asimov M249 연사 속도를 맞췄습니다."
 }
